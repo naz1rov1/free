@@ -201,6 +201,38 @@ header {
   height: 93px;
 }
 
+.btn-3 {
+  width: 231px;
+  height: 71px;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 40px;
+}
+
+
+.amperia  {
+   margin-top: 144px;
+}
+
+
+
+
+.amperia-in {
+  display: flex;
+  gap: 60px;
+  margin-top: 0px;
+  justify-content: start;
+  align-items: center;
+}
+.amperia{
+width: 100%;
+}
+
+.h-5 {
+  font-size: 55px;
+}
+
+
 @media (max-width: 1024px) {
   .container {
     max-width: 900px;
@@ -369,47 +401,54 @@ header {
   .h-2 {
     font-size: 30px;
   }
+
+  .h-5 {
+    font-size: 30px;
+  }
+  .btn-3{
+    width: 130px;
+    height: 40px;
+  }
 }
 
 @media (max-width: 500px) {
   .container {
     max-width: 360px;
   }
-    .content img {
+  .content img {
     width: 360px;
     height: 200px;
   }
 
-    .text {
+  .text {
     font-size: 16px;
     line-height: 100%;
     letter-spacing: 0%;
   }
 
-   .h-3 {
+  .h-3 {
     width: 360px;
     font-size: 22px;
   }
-   .h-2 {
+  .h-2 {
     font-size: 22px;
   }
 
-   .blue {
+  .blue {
     width: 360px;
     font-size: 16px;
     letter-spacing: 0%;
     line-height: 100%;
   }
 
-   .content-2 img {
+  .content-2 img {
     width: 360px;
     height: 200px;
   }
-   .elements {
- 
+  .elements {
     width: 360px;
   }
-   .text-box h2 {
+  .text-box h2 {
     font-size: 30px;
     color: var(--white);
   }
